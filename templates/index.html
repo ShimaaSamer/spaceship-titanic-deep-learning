@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Spaceship Titanic Prediction</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+    <!-- ============================= -->
+    <!-- Navigation Bar -->
+    <!-- ============================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            🚀 SpaceShip AI
+
+        </div>
+
+        <div class="nav-text">
+
+            Deep Learning Prediction System
+
+        </div>
+
+    </nav>
+
+
+    <!-- ============================= -->
+    <!-- Main Container -->
+    <!-- ============================= -->
+
+    <main class="container">
+
+
+        <!-- ============================= -->
+        <!-- Hero Section -->
+        <!-- ============================= -->
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <span class="badge">
+
+                    AI POWERED
+
+                </span>
+
+
+                <h1>
+
+                    Spaceship Titanic
+
+                    <span>
+
+                        Passenger Prediction
+
+                    </span>
+
+                </h1>
+
+
+                <p>
+
+                    Predict whether a passenger will be transported
+                    to another dimension using our Deep Neural Network.
+
+                </p>
+
+            </div>
+
+
+            <div class="hero-icon">
+
+                🚀
+
+            </div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- Prediction Card -->
+        <!-- ============================= -->
+
+        <section class="prediction-card">
+
+
+            <div class="card-header">
+
+                <h2>
+
+                    Passenger Information
+
+                </h2>
+
+
+                <p>
+
+                    Enter passenger details to generate a prediction
+
+                </p>
+
+            </div>
+
+
+            <form method="POST">
+
+
+                <!-- ============================= -->
+                <!-- Basic Information -->
+                <!-- ============================= -->
+
+                <div class="section-title">
+
+                    <span>01</span>
+
+                    Basic Information
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Home Planet
+
+                        </label>
+
+
+                        <select name="HomePlanet"
+                                required>
+
+                            <option value="Earth">
+
+                                Earth
+
+                            </option>
+
+                            <option value="Europa">
+
+                                Europa
+
+                            </option>
+
+                            <option value="Mars">
+
+                                Mars
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Destination
+
+                        </label>
+
+
+                        <select name="Destination"
+                                required>
+
+                            <option value="TRAPPIST-1e">
+
+                                TRAPPIST-1e
+
+                            </option>
+
+                            <option value="55 Cancri e">
+
+                                55 Cancri e
+
+                            </option>
+
+                            <option value="PSO J318.5-22">
+
+                                PSO J318.5-22
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Age
+
+                        </label>
+
+
+                        <input type="number"
+                               name="Age"
+                               min="0"
+                               max="100"
+                               placeholder="Enter age"
+                               required>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Passenger Name
+
+                        </label>
+
+
+                        <input type="text"
+                               name="Name"
+                               placeholder="Enter passenger name">
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- Travel Information -->
+                <!-- ============================= -->
+
+                <div class="section-title">
+
+                    <span>02</span>
+
+                    Travel Information
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Cabin
+
+                        </label>
+
+
+                        <input type="text"
+                               name="Cabin"
+                               placeholder="Example: B/0/P">
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            CryoSleep
+
+                        </label>
+
+
+                        <select name="CryoSleep">
+
+                            <option value="False">
+
+                                No
+
+                            </option>
+
+                            <option value="True">
+
+                                Yes
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            VIP
+
+                        </label>
+
+
+                        <select name="VIP">
+
+                            <option value="False">
+
+                                No
+
+                            </option>
+
+                            <option value="True">
+
+                                Yes
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- Spending Information -->
+                <!-- ============================= -->
+
+                <div class="section-title">
+
+                    <span>03</span>
+
+                    Spending Information
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Room Service
+
+                        </label>
+
+
+                        <input type="number"
+                               name="RoomService"
+                               min="0"
+                               value="0">
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Food Court
+
+                        </label>
+
+
+                        <input type="number"
+                               name="FoodCourt"
+                               min="0"
+                               value="0">
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Shopping Mall
+
+                        </label>
+
+
+                        <input type="number"
+                               name="ShoppingMall"
+                               min="0"
+                               value="0">
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            Spa
+
+                        </label>
+
+
+                        <input type="number"
+                               name="Spa"
+                               min="0"
+                               value="0">
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+
+                            VR Deck
+
+                        </label>
+
+
+                        <input type="number"
+                               name="VRDeck"
+                               min="0"
+                               value="0">
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- ============================= -->
+                <!-- Submit Button -->
+                <!-- ============================= -->
+
+                <button type="submit"
+                        class="predict-btn">
+
+
+                    <span>
+
+                        Predict Transportation
+
+                    </span>
+
+
+                    <span>
+
+                        →
+
+                    </span>
+
+
+                </button>
+
+
+            </form>
+
+
+            <!-- ============================= -->
+            <!-- Prediction Result -->
+            <!-- ============================= -->
+
+            {% if prediction %}
+
+            <div class="result-card
+                {% if prediction == 'Transported' %}
+                    success
+                {% else %}
+                    danger
+                {% endif %}">
+
+
+                <div class="result-icon">
+
+                    {% if prediction == 'Transported' %}
+
+                        🚀
+
+                    {% else %}
+
+                        🛰️
+
+                    {% endif %}
+
+                </div>
+
+
+                <div class="result-content">
+
+
+                    <p class="result-label">
+
+                        PREDICTION RESULT
+
+                    </p>
+
+
+                    <h2>
+
+                        {{ prediction }}
+
+                    </h2>
+
+
+                    {% if probability %}
+
+                    <p>
+
+                        Model Confidence:
+
+                        <strong>
+
+                            {{ probability }}%
+
+                        </strong>
+
+                    </p>
+
+                    {% endif %}
+
+
+                </div>
+
+
+            </div>
+
+            {% endif %}
+
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- Model Information -->
+        <!-- ============================= -->
+
+        <section class="model-info">
+
+
+            <div class="info-card">
+
+                <span class="info-icon">
+
+                    🧠
+
+                </span>
+
+                <div>
+
+                    <h3>
+
+                        Deep Neural Network
+
+                    </h3>
+
+                    <p>
+
+                        128 → 64 → 32 neurons
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <span class="info-icon">
+
+                    ⚡
+
+                </span>
+
+                <div>
+
+                    <h3>
+
+                        AdamW Optimizer
+
+                    </h3>
+
+                    <p>
+
+                        Weight Decay Regularization
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <span class="info-icon">
+
+                    📊
+
+                </span>
+
+                <div>
+
+                    <h3>
+
+                        Batch Normalization
+
+                    </h3>
+
+                    <p>
+
+                        Stable Model Training
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ============================= -->
+    <!-- Footer -->
+    <!-- ============================= -->
+
+    <footer>
+
+        <p>
+
+            Spaceship Titanic AI Prediction System
+
+        </p>
+
+
+        <span>
+
+            Built with Flask & TensorFlow
+
+        </span>
+
+    </footer>
+
+
+</body>
+
+</html>
