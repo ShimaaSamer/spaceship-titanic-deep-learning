@@ -1,6 +1,3 @@
-أكيد 👌 ده **README.md كامل قابل للنسخ مباشرة**. انسخيه كله كما هو:
-
-````markdown
 # 🚀 Spaceship Titanic - Deep Learning Prediction
 
 An end-to-end Deep Learning project that predicts whether a passenger was transported to another dimension using the Spaceship Titanic dataset.
@@ -40,8 +37,6 @@ Kaggle Submission
         ↓
 Flask Deployment
 ````
-
----
 
 ## 🔍 Dataset
 
